@@ -1,2 +1,3 @@
 # WebdevTask1
 This project is a responsive landing page for a cake shop made using HTML and CSS. It has a header, hero section with cake image and order button, and a footer. The layout is simple, mobile‑friendly, and visually attractive.
+I learnt how to create a basic webpage using HTML for content and CSS for styling. I understood the structure of a landing page with a header, hero section with cake image and button, and footer. I learnt how to add images using both online links and local folders, design the layout using Flexbox, and apply styles like colors, fonts, hover effects, and shadows. I also learnt to make the page responsive using media queries so it looks good on mobile, and tested it using Live Server in VS Code for quick previews.
